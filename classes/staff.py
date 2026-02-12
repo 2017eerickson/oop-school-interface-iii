@@ -7,6 +7,7 @@ class Staff(Person):
     def __init__(self, name, age, password, role, employee_id):
         super().__init__(name, age, password, role)
         self.employee_id = employee_id
+        
 
     @classmethod
     def objects(cls):
@@ -18,5 +19,6 @@ class Staff(Person):
             reader = csv.DictReader(csvfile)
             for row in reader:
                 staff.append(Staff(**dict(row)))
-
+                print(Staff(**dict(row)))
         return staff
+    

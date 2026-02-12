@@ -1,4 +1,5 @@
 from classes.school import School 
+from classes.student import Student
 
 school = School('Ridgemont High') 
 
@@ -11,5 +12,7 @@ while True:
         student_id = input('Enter student id:')
         student_string = str(school.find_student_by_id(student_id))
         print(student_string)
+    elif mode == "3":
+        print(Student.create_student())
     elif mode == '5':
         break

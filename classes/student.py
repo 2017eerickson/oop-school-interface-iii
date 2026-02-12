@@ -23,3 +23,12 @@ class Student(Person):
                 students.append(Student(**dict(row)))
 
         return students
+
+    @classmethod
+    def create_student(cls):
+        student_data = {'role':'student'}
+        student_data['name']      = input('Enter student name: \n')
+        student_data['age']       = input('Enter student age: \n')
+        student_data['school_id'] = input('Enter student school id: \n')
+        student_data['password']  = input('Enter student password: \n')
+        return f"{student_data["name"]} with school id : {student_data["school_id"]} has been created"
